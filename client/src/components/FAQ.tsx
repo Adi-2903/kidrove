@@ -33,15 +33,15 @@ export default function FAQ() {
   };
 
   return (
-    <section className="relative py-20 px-4">
+    <section className="relative py-20 px-4 bg-slate-50">
       <div className="glow-orb-pink top-10 right-10"></div>
       
       <div className="max-w-4xl mx-auto relative z-10">
         <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-5xl font-extrabold mb-4 bg-gradient-to-r from-brand-pink to-brand-primary bg-clip-text text-transparent">
+          <h2 className="text-3xl md:text-5xl font-extrabold mb-4 bg-gradient-to-r from-brand-pink to-brand-orange bg-clip-text text-transparent">
             Frequently Asked Questions
           </h2>
-          <p className="text-slate-400 max-w-xl mx-auto">
+          <p className="text-slate-600 max-w-xl mx-auto">
             Got questions about the workshop? We have answers.
           </p>
         </div>
@@ -53,15 +53,15 @@ export default function FAQ() {
             return (
               <div
                 key={i}
-                className="rounded-2xl glass-card overflow-hidden transition-all duration-300 border border-slate-800 hover:border-slate-700/80"
+                className="rounded-2xl bg-white border border-slate-200 overflow-hidden shadow-sm transition-all duration-300 hover:border-slate-300"
               >
                 <button
                   onClick={() => toggleFAQ(i)}
                   className="w-full flex items-center justify-between p-6 text-left focus:outline-none"
                 >
                   <div className="flex items-center gap-3">
-                    <HelpCircle className="w-5 h-5 text-brand-teal flex-shrink-0" />
-                    <span className="font-bold text-white text-base md:text-lg">{faq.question}</span>
+                    <HelpCircle className="w-5 h-5 text-brand-green flex-shrink-0" />
+                    <span className="font-bold text-slate-800 text-base md:text-lg">{faq.question}</span>
                   </div>
                   <ChevronDown
                     className={`w-5 h-5 text-slate-400 transition-transform duration-300 ${
@@ -71,10 +71,10 @@ export default function FAQ() {
                 </button>
                 <div
                   className={`transition-all duration-300 ease-in-out ${
-                    isOpen ? 'max-h-60 border-t border-slate-800/60' : 'max-h-0 opacity-0'
+                    isOpen ? 'max-h-60 border-t border-slate-100' : 'max-h-0 opacity-0'
                   } overflow-hidden`}
                 >
-                  <p className="p-6 text-slate-300 leading-relaxed text-sm md:text-base bg-slate-900/20">
+                  <p className="p-6 text-slate-600 leading-relaxed text-sm md:text-base bg-slate-50/50">
                     {faq.answer}
                   </p>
                 </div>

@@ -4,6 +4,8 @@ import Details from './components/Details';
 import Outcomes from './components/Outcomes';
 import FAQ from './components/FAQ';
 import Form from './components/Form';
+import Testimonials from './components/Testimonials';
+import Recommender from './components/Recommender';
 import { Sparkles, Menu, X, ArrowUp } from 'lucide-react';
 
 export default function App() {
@@ -29,9 +31,11 @@ export default function App() {
           </a>
 
           {/* Desktop Nav Links */}
-          <nav className="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-600">
+          <nav className="hidden lg:flex items-center gap-8 text-sm font-semibold text-slate-600">
             <a href="#details" className="hover:text-brand-orange transition-colors">Details</a>
+            <a href="#quiz" className="hover:text-brand-orange transition-colors">Track Finder</a>
             <a href="#outcomes" className="hover:text-brand-green transition-colors">Curriculum</a>
+            <a href="#testimonials" className="hover:text-brand-pink transition-colors">Reviews</a>
             <a href="#faq" className="hover:text-brand-pink transition-colors">FAQs</a>
             <a
               href="#register"
@@ -44,7 +48,7 @@ export default function App() {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="md:hidden p-2 rounded-lg text-slate-500 hover:text-slate-800 hover:bg-slate-100 transition-colors"
+            className="lg:hidden p-2 rounded-lg text-slate-500 hover:text-slate-800 hover:bg-slate-100 transition-colors"
           >
             {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>
@@ -52,7 +56,7 @@ export default function App() {
 
         {/* Mobile Dropdown Nav */}
         {mobileMenuOpen && (
-          <div className="md:hidden border-t border-slate-200 bg-white/95 backdrop-blur-lg px-4 py-6 space-y-4 text-center shadow-lg">
+          <div className="lg:hidden border-t border-slate-200 bg-white/95 backdrop-blur-lg px-4 py-6 space-y-4 text-center shadow-lg">
             <a
               href="#details"
               onClick={() => setMobileMenuOpen(false)}
@@ -61,11 +65,25 @@ export default function App() {
               Details
             </a>
             <a
+              href="#quiz"
+              onClick={() => setMobileMenuOpen(false)}
+              className="block text-lg font-semibold text-slate-600 hover:text-brand-orange py-2"
+            >
+              Track Finder
+            </a>
+            <a
               href="#outcomes"
               onClick={() => setMobileMenuOpen(false)}
               className="block text-lg font-semibold text-slate-600 hover:text-brand-green py-2"
             >
               Curriculum
+            </a>
+            <a
+              href="#testimonials"
+              onClick={() => setMobileMenuOpen(false)}
+              className="block text-lg font-semibold text-slate-600 hover:text-brand-pink py-2"
+            >
+              Reviews
             </a>
             <a
               href="#faq"
@@ -100,17 +118,27 @@ export default function App() {
         {/* 2. Details Grid */}
         <Details />
 
-        {/* 3. Learning Outcomes Section */}
+        {/* 3. Track Finder Questionnaire */}
+        <div id="quiz">
+          <Recommender />
+        </div>
+
+        {/* 4. Learning Outcomes Section */}
         <div id="outcomes">
           <Outcomes />
         </div>
 
-        {/* 4. FAQ Section */}
+        {/* 5. Testimonials Section */}
+        <div id="testimonials">
+          <Testimonials />
+        </div>
+
+        {/* 6. FAQ Section */}
         <div id="faq">
           <FAQ />
         </div>
 
-        {/* 5. Registration Form */}
+        {/* 7. Registration Form */}
         <Form />
       </main>
 
@@ -138,7 +166,9 @@ export default function App() {
             <h4 className="text-slate-950 font-bold text-sm uppercase tracking-wider mb-4">Workshop</h4>
             <ul className="space-y-2.5 text-sm text-slate-500">
               <li><a href="#details" className="hover:text-brand-orange transition-colors">Details</a></li>
+              <li><a href="#quiz" className="hover:text-brand-orange transition-colors">Track Finder</a></li>
               <li><a href="#outcomes" className="hover:text-brand-green transition-colors">Curriculum</a></li>
+              <li><a href="#testimonials" className="hover:text-brand-pink transition-colors">Reviews</a></li>
               <li><a href="#faq" className="hover:text-brand-pink transition-colors">FAQs</a></li>
               <li><a href="#register" className="hover:text-brand-orange transition-colors">Register</a></li>
             </ul>

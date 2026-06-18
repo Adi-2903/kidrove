@@ -18,8 +18,9 @@ To run the entire project (both client and server) concurrently with a single co
    npm run dev
    ```
 3. Open your browser:
-   - **Frontend UI:** [http://localhost:5173](http://localhost:5173)
-   - **Backend API:** [http://localhost:5000](http://localhost:5000)
+   - **Live Vercel Demo:** [https://kidrove-gules.vercel.app/](https://kidrove-gules.vercel.app/)
+   - **Local Frontend UI:** [http://localhost:5173](http://localhost:5173)
+   - **Local Backend API:** [http://localhost:5000](http://localhost:5000)
 
 ---
 
